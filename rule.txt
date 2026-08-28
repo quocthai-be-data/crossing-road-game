@@ -1,0 +1,22 @@
+CROSSING ROAD - RULES
+
+Goal: reach === at the top. Finish 5 levels to win.
+
+Each level starts with 10 lives and 10 bonus points.
+A death costs 1 life AND 1 bonus point.
+Bonus points add to TOTAL only when you finish the level.
+10 deaths on the same level = Game Over.
+Lives and bonus reset to 10 on a new level.
+Max TOTAL is 50 (no deaths in any level).
+LEVEL SCORE* on the HUD is not yet added to TOTAL.
+
+C=Car (fast, right)   T=Truck (slow, left)
+B=Bird (fast, right)  D=Dinosaur (slow, left)
+Lights G/R stop cars and trucks only, not animals.
+
+PLAYING:  WASD move  P pause  L save  R records  ESC quit
+PAUSED:   P resume   L save   R records  ESC quit
+AFTER DEATH:  Y retry this level   N or ESC return to menu
+GAME OVER:    Y Continue   N Return to Menu
+              then T same name   N new name
+YOU WIN:      Y Continue   N Return to Menu
